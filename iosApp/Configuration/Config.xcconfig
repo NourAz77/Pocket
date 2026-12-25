@@ -1,0 +1,4 @@
+// Set TEAM_ID to your Apple Developer team ID to run on a real iPhone (Xcode > Signing & Capabilities also works).
+TEAM_ID=
+BUNDLE_ID=com.moneytracker.app
+APP_NAME=Pocket
